@@ -1,0 +1,51 @@
+﻿@page
+@model ESHApp.Pages.ReplaceEmployeeTitle
+@{
+    ViewData["Title"] = "Replace Employee Title";
+}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h4 class="card-title mb-3">
+                        Replace Employee Title File
+                    </h4>
+
+                    <p class="text-muted">
+                        Upload a new <strong>EmployeeTitle.xlsx</strong> file to replace the existing one.
+                    </p>
+
+                    <form method="post" enctype="multipart/form-data">
+                        <div class="mb-3">
+                            <label class="form-label">
+                                EmployeeTitle.xlsx
+                            </label>
+                            <input type="file"
+                                   class="form-control"
+                                   asp-for="UploadedFile"
+                                   accept=".xlsx"
+                                   required />
+                        </div>
+
+                        <div class="d-flex justify-content-end">
+                            <button type="submit" class="btn btn-primary">
+                                Replace File
+                            </button>
+                        </div>
+                    </form>
+
+                    @if (!string.IsNullOrEmpty(Model.Message))
+                    {
+                        <div class="alert alert-info mt-3" role="alert">
+                            @Model.Message
+                        </div>
+                    }
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+}

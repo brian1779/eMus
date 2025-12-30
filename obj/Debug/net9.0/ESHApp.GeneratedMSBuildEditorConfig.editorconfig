@@ -9,53 +9,57 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = ESHApp
 build_property.RootNamespace = ESHApp
-build_property.ProjectDir = C:\Users\Brian\Documents\Coding Projects\eMus-main\
+build_property.ProjectDir = C:\Users\Om gupta\RiderProjects\eMus\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\Brian\Documents\Coding Projects\eMus-main
+build_property.MSBuildProjectDirectory = C:\Users\Om gupta\RiderProjects\eMus
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/Error.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/Index.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/Login.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/Logout.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/Logout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9nb3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/Privacy.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/ProcessPayComFile.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/ProcessPayComFile.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvY2Vzc1BheUNvbUZpbGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/ReplaceEmployeeTitle.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVwbGFjZUVtcGxveWVlVGl0bGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/_ViewImports.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/_ViewStart.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Brian/Documents/Coding Projects/eMus-main/Pages/Shared/_Layout.cshtml]
+[C:/Users/Om gupta/RiderProjects/eMus/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-mnp1ttcy1s
