@@ -1,0 +1,42 @@
+﻿<Properties StartupConfiguration="{5A4CDD74-861E-481F-8F9D-0614D622D53F}|https" GitUserInfo="UsingMD">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Pages/ProcessPayComFile.cshtml.cs">
+    <Files>
+      <File FileName="Pages/Shared/_Layout.cshtml" />
+      <File FileName="Pages/Index.cshtml" />
+      <File FileName="Pages/ProcessPayComFile.cshtml" />
+      <File FileName="Pages/ProcessPayComFile.cshtml.cs" Line="233" Column="63" />
+      <File FileName="Program.cs" />
+      <File FileName="wwwroot/css/site.css" />
+      <File FileName="appsettings.Development.json" Line="1" Column="1" />
+      <File FileName="Data/PR 401K 08.14.25 NS.csv" Line="1" Column="99" />
+      <File FileName="Models/PaycomRecord.cs" Line="22" Column="40" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="ESHApp">
+            <Node name="ESHApp">
+              <Node name="Data" expanded="True" />
+              <Node name="Pages" expanded="True">
+                <Node name="Shared" expanded="True" />
+                <Node name="ProcessPayComFile.cshtml" expanded="True">
+                  <Node name="ProcessPayComFile.cshtml.cs" selected="True" />
+                </Node>
+              </Node>
+              <Node name="wwwroot" expanded="True">
+                <Node name="downloads" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.ESHApp PreferredExecutionTarget="/Applications/Google Chrome.app" />
+</Properties>

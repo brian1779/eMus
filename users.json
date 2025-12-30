@@ -1,0 +1,24 @@
+﻿{
+    "Auth": {
+        "Users": [
+            {
+                "Username": "barrett",
+                "DisplayName": "Barrett Mcleod",
+                "Password": "Crisp-Maple!Raven73",
+                "AvatarUrl" : "/assets/avatars/avatar1.svg"
+            },
+            {
+                "Username": "ESH",
+                "DisplayName": "ESH Admin",
+                "Password": "Cedar.Nova#Rune68",
+                "AvatarUrl": "/assets/avatars/avatar2.svg"
+            },
+            {
+                "Username": "Admin",
+                "DisplayName": "Admin",
+                "Password": "Quartz-Anchor*Lyric91",
+                "AvatarUrl": "/assets/avatars/avatar1.svg"
+            }
+        ]
+    }
+}

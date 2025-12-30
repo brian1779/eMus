@@ -1,0 +1,38 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="container py-5">
+
+    <!-- Row 1: 4 buttons -->
+    <div class="row mb-5 justify-content-center">
+        <div class="col-6 col-md-3 mb-4">
+            <a class="btn btn-success big-square-btn" asp-page="/ProcessPaycomFile">Process Paycom File</a>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+            <button class="btn btn-warning big-square-btn" asp-page=" /ReplaceEmployeeTitle">Replace Employee Title</button>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+            <button class="btn btn-info big-square-btn">TBD</button>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+            <button class="btn btn-danger big-square-btn">TBD</button>
+        </div>
+    </div>
+
+    <!-- Row 2: 3 buttons centered -->
+    <div class="row justify-content-center">
+        <div class="col-6 col-md-3 mb-4">
+            <button class="btn btn-primary big-square-btn">TBD</button>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+            <button class="btn btn-secondary big-square-btn">TBD</button>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+            <button class="btn btn-dark big-square-btn">TBD</button>
+        </div>
+    </div>
+
+</div>

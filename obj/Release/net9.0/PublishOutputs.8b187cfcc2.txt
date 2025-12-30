@@ -1,0 +1,24 @@
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\Data\Customer & Segment Code list.xlsx
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\Data\EmployeeTitle.xlsx
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\Models\AuthOptions.cs
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\ESHApp.exe
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\appsettings.Development.json
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\appsettings.json
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\users.json
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\Assets\Avatars\avatar1.svg
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\Assets\Avatars\avatar2.svg
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\Assets\Avatars\default.svg
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\ESHApp.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\ESHApp.deps.json
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\ESHApp.runtimeconfig.json
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\ESHApp.pdb
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\BCrypt.Net-Next.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\ClosedXML.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\DocumentFormat.OpenXml.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\ExcelNumberFormat.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\Microsoft.Win32.SystemEvents.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\System.Drawing.Common.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\System.IO.Packaging.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\runtimes\win\lib\netcoreapp2.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\runtimes\unix\lib\netcoreapp2.0\System.Drawing.Common.dll
+C:\Users\Brian\Documents\Coding Projects\eMus-main\publish\runtimes\win\lib\netcoreapp2.0\System.Drawing.Common.dll

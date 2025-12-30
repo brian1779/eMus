@@ -1,0 +1,64 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+.btn-xl {
+    padding: 1.25rem 2.5rem;
+    font-size: 1.5rem;
+    border-radius: 0.3rem;
+}
+
+.big-square-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    font-size: 1.5rem;
+    border-radius: 1rem;
+}
+
+@media (min-width: 768px) {
+    .big-square-btn {
+        font-size: 2rem;
+    }
+}
+
+/* Fixed sidebar */
+.sidebar {
+    width: 240px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    padding-top: 1rem;
+    background-color: #343a40;
+}
+
+/* Push main content aside */
+main {
+    margin-left: 240px;
+}

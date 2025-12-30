@@ -1,0 +1,45 @@
+﻿@page
+@model LoginModel
+@{
+    ViewData["Title"] = "Login";
+    Layout = null;  /* Hide your sidebar layout for a clean, centered login */
+}
+
+<link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+<div class="container min-vh-100 d-flex align-items-center justify-content-center">
+    <div class="card shadow rounded-4 p-4" style="max-width: 420px; width: 100%;">
+        <h2 class="text-center mb-3">Sign In</h2>
+
+        @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+        {
+            <div class="alert alert-danger text-center py-2">@Model.ErrorMessage</div>
+        }
+
+        <form method="post" novalidate>
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3 text-center">
+                <label asp-for="Username" class="form-label fw-semibold w-100">Username</label>
+                <input asp-for="Username" class="form-control text-center" autocomplete="username" />
+                <span asp-validation-for="Username" class="text-danger small d-block mt-1"></span>
+            </div>
+
+            <div class="mb-4 text-center">
+                <label asp-for="Password" class="form-label fw-semibold w-100">Password</label>
+                <input asp-for="Password" type="password" class="form-control text-center" autocomplete="current-password" />
+                <span asp-validation-for="Password" class="text-danger small d-block mt-1"></span>
+            </div>
+
+            <input type="hidden" name="returnUrl" value="@Request.Query["ReturnUrl"]" />
+
+            <button type="submit" class="btn btn-primary d-block mx-auto w-100">
+                Login
+            </button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
